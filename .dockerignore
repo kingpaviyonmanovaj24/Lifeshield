@@ -1,0 +1,28 @@
+# Environment variables / secrets
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+
+# Customer enquiry data (personal information)
+data
+**/enquiries.json
+
+# Dependencies (installed inside the image)
+**/node_modules
+
+# Logs and build output
+logs
+**/*.log
+dist
+.dist
+
+# Not needed at runtime
+.git
+.gitignore
+.dockerignore
+Dockerfile
+docker-compose.yml
+*.md
+.vscode
+.idea
