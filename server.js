@@ -12,8 +12,8 @@ app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-// Serve static files from project root
-app.use(express.static(__dirname));
+// Serve only the front end, never the project root (it holds customer data)
+app.use(express.static(path.join(__dirname, 'Front-end')));
 
 // ======================== DATABASE SETUP ========================
 // Using JSON file for storage (can be upgraded to MongoDB)
