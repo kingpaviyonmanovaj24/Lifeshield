@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Customer enquiry data (personal information)
+/data/
+enquiries.json
+
+# Logs
+logs/
+*.log
+
+# Build output
+dist/
+.dist/
+
+# Certificates and keys
+*.pem
+*.key
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
