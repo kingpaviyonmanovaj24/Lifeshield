@@ -1,5 +1,5 @@
 # Multi-stage build for optimized image size
-FROM node:14-alpine as builder
+FROM node:24-alpine as builder
 
 WORKDIR /app
 
@@ -7,10 +7,10 @@ WORKDIR /app
 COPY package*.json ./
 
 # Install production dependencies only
-RUN npm ci --only=production
+RUN npm ci --omit=dev
 
 # Runtime stage
-FROM node:14-alpine
+FROM node:24-alpine
 
 WORKDIR /app
 
